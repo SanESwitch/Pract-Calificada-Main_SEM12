@@ -1,0 +1,8 @@
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_practica_calificada\bin\Debug\Sem12_practica_calificada.exe.config
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_practica_calificada\bin\Debug\Sem12_practica_calificada.exe
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_practica_calificada\bin\Debug\Sem12_practica_calificada.pdb
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_practica_calificada\obj\Debug\Sem12_practica_calificada.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_practica_calificada\obj\Debug\Sem12_practica_calificada.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_practica_calificada\obj\Debug\Sem12_practica_calificada.exe
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_practica_calificada\obj\Debug\Sem12_practica_calificada.pdb
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_practica_calificada\obj\Debug\Sem12_practica_calificada.exe.config

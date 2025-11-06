@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Desktop\\SEM12_Pract\\Sem12_practica_calificada\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{776C5756-A3CB-46AA-B351-5117F7B16A87}|Sem12_practica_calificada.csproj|c:\\users\\usuario\\desktop\\sem12_pract\\sem12_practica_calificada\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{776C5756-A3CB-46AA-B351-5117F7B16A87}|Sem12_practica_calificada.csproj|solutionrelative:libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{776C5756-A3CB-46AA-B351-5117F7B16A87}|Sem12_practica_calificada.csproj|C:\\Users\\Usuario\\Desktop\\SEM12_Pract\\Sem12_practica_calificada\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{776C5756-A3CB-46AA-B351-5117F7B16A87}|Sem12_practica_calificada.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Libreria.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\SEM12_Pract\\Sem12_practica_calificada\\Libreria.cs",
+              "RelativeDocumentMoniker": "Libreria.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\SEM12_Pract\\Sem12_practica_calificada\\Libreria.cs",
+              "RelativeToolTip": "Libreria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:36:58.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\SEM12_Pract\\Sem12_practica_calificada\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\SEM12_Pract\\Sem12_practica_calificada\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:26:25.041Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
