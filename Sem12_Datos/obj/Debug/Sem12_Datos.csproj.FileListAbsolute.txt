@@ -1,0 +1,7 @@
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_Datos\obj\Debug\Sem12_Datos.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_Datos\obj\Debug\Sem12_Datos.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_Datos\bin\Debug\Sem12_Datos.exe.config
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_Datos\bin\Debug\Sem12_Datos.exe
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_Datos\bin\Debug\Sem12_Datos.pdb
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_Datos\obj\Debug\Sem12_Datos.exe
+C:\Users\Usuario\Desktop\SEM12_Pract\Sem12_Datos\obj\Debug\Sem12_Datos.pdb
